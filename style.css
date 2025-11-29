@@ -1,0 +1,26 @@
+.mainHeading{
+    .heading{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: double;
+        font-family: Arial, Helvetica, sans-serif;
+        border-radius:none;
+    }
+}
+.profilePic{
+    .jpg{
+        height: 400px;
+        width: 400px;
+        margin-right: 1582px;
+    }
+    margin-top: 0px;
+    margin-left: 1582px;
+}
+
+@media screen and (min-width=1000px){
+    body{
+        background-color: red;
+    }
+       
+}
